@@ -11,7 +11,8 @@ export default function App() {
         <nav className="nav">
           <div className="brand">
             <GiPrayerBeads size={22} />
-            <span>My Dua of the Day</span>
+           <span>NSDA React Task 1</span>
+
           </div>
           <div className="menu">
             <NavLink to="/" end>Home</NavLink>
